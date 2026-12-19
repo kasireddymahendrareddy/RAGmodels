@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="4dp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="1dp"
+    app:strokeColor="#E2E8F0"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvChunkCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#DBEAFE"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:textColor="#1E40AF"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                tools:text="Privacy Policy" />
+
+            <TextView
+                android:id="@+id/tvChunkId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:textColor="#64748B"
+                android:textSize="11sp"
+                tools:text="doc_privacy_policy_chunk_3" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvChunkSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="#0F172A"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            tools:text="Privacy Policy §4.1 Account Deletion and Data Retention" />
+
+        <TextView
+            android:id="@+id/tvChunkText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="#334155"
+            android:textSize="12sp"
+            tools:text="When a user requests account deletion, all personal records enter a 30-day soft-delete grace period..." />
+
+        <TextView
+            android:id="@+id/tvVectorPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="#F1F5F9"
+            android:padding="6dp"
+            android:textColor="#475569"
+            android:fontFamily="monospace"
+            android:textSize="10sp"
+            tools:text="Vector Embedding (32-D): [0.18, 0.42, 0.05, 0.89, 0.00, 0.31, ...]" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
